@@ -2,17 +2,17 @@
 Contributors: wordpressdotorg
 Tags: fields, custom fields, meta, scf
 Requires at least: 6.0
-Tested up to: 6.6
+Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 6.4.1-beta3
+Stable tag: 6.4.1-beta4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Secure Custom Fields (SCF) offers an intuitive way for developers to enhance WordPress content management by adding extra fields and options without coding requirements. This plugin will deactivate Advanced Custom Fields or the legacy Secure Custom Fields to avoid duplicate code errors.
+Secure Custom Fields boosts content management with custom fields and options. It deactivates Advanced Custom Fields to prevent duplicate code errors.
 
 == Description ==
 
-SCF extends WordPress’s capabilities, transforming it into a flexible content management tool. With SCF, managing custom data becomes straightforward and efficient.
+Secure Custom Fields (SCF) extends WordPress’s capabilities, transforming it into a flexible content management tool. With SCF, managing custom data becomes straightforward and efficient.
 
 **Easily create fields on demand.**
 The SCF builder makes it easy to add fields to WordPress edit screens, whether you’re adding a new “ingredients” field to a recipe or designing complex metadata for a specialized site.
@@ -35,7 +35,6 @@ Installing this plugin will deactivate plugins with matching function names/func
 * Clear and easy-to-use setup
 * Robust functions for content management
 * Over 30 Field Types
-* Millions of Users
 
 == Screenshots ==
 
@@ -50,6 +49,13 @@ This plugin builds upon and is a fork of the previous work done by the contribut
 
 
 == Changelog ==
+= 6.4.1 =
+* Unreleased: In beta *
+
+* Forked from Advanced Custom Fields®
+* Various updates to coding standards.
+* Updated to rely on the WordPress.org translation packs for all strings.
+
 = 6.3.9 =
 *Release Date 22nd October 2024*
 
@@ -72,3 +78,8 @@ This plugin builds upon and is a fork of the previous work done by the contribut
 *Release Date 7th October 2024*
 
 * Security - SCF defined Post Type and Taxonomy metabox callbacks no longer have access to $_POST data. (Thanks to the Automattic Security Team for the disclosure)
+
+== Upgrade Notice ==
+
+= 6.4.1-beta4 =
+This update changes the main file name. Updates should seamlessly work, but please confirm the plugin is active after upgrade.
